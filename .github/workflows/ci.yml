@@ -68,7 +68,7 @@ jobs:
         # outright: "the Go language version used to build golangci-lint is lower than
         # the targeted Go version". Pinned rather than floating so a new release cannot
         # turn this red on an unrelated commit.
-        uses: golangci/golangci-lint-action@ba0d7d2ec06a0ea1cb5fa41b2e4a3ab91d21278a # v9.3.0
+        uses: golangci/golangci-lint-action@7ea8a6a1a5d2fe712d3dd4b2c555144a110eb5b6 # v10.0.0
         with:
           # 2.13.0 is the first release that supports a go1.27 target.
           version: v2.13.2
